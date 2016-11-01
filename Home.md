@@ -1,2 +1,25 @@
-There shall be only 1 wiki page 
-      -dafeder
+>There shall be only 1 wiki page 
+>      -@dafeder
+
+current site: http://experimentalfarmnetwork.org/
+
+## workflow
+
+## Features
+
+* Updates
+* Map
+* Contact info
+* Volunteer relation
+* ratings for Volunteers
+* Questionaires from google forms (yaml form?)
+  ++ [Researcher/Project Designer Form:](https://docs.google.com/forms/d/e/1FAIpQLSdrzsDou1uzdQZ92npqDddIxP688HXyo0eZJGcR5dCm7wOcjQ/viewform)
+  ++ [Grower/Volunteer Form:](https://docs.google.com/forms/d/e/1FAIpQLSfDImmeZDgPskLOIrfKhwRxg1oh0yJgQNzEM-FUsWg5gBzCqg/viewform)
+
+## Wireframes
+__Project Overview:__ https://projects.invisionapp.com/share/FT8DGRQK8#/screens/182808511
+__Project Page:__ https://projects.invisionapp.com/share/FT8DGRQK8#/screens
+__Project info:__ https://projects.invisionapp.com/share/FT8DGRQK8#/screens/182808509
+
+## Design
+ideas: clean and important info like [airbnb](https://www.airbnb.com/rooms/15238171?adults=1&children=0&infants=0&s=hKtwkEGo)
