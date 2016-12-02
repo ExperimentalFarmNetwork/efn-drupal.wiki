@@ -27,3 +27,7 @@ ideas: clean and important info like [airbnb](https://www.airbnb.com/rooms/15238
 ## API
 a list of possibly interesting APIs:
 + http://www.usda.gov/wps/portal/usda/usdahome?navid=USDA_DEVELOPER
+
+## Local environment
+
+Use [this example](https://gist.github.com/dafeder/9a7ad9187358777325e40dfdb70cb10a) for a settings.local.php file, replacing the database connection info with your own.
