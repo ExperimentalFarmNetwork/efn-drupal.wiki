@@ -31,3 +31,8 @@ a list of possibly interesting APIs:
 ## Local environment
 
 Use [this example](https://gist.github.com/dafeder/9a7ad9187358777325e40dfdb70cb10a) for a settings.local.php file, replacing the database connection info with your own.
+
+## Drush on Pantheon
+
+> you have to add ``--strict=01` to most drush commands to get them to work
+> -@dafeder, Dec 8 2016
