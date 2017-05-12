@@ -36,3 +36,10 @@ Use [this example](https://gist.github.com/dafeder/9a7ad9187358777325e40dfdb70cb
 
 > you have to add ``--strict=01` to most drush commands to get them to work
 > -@dafeder, Dec 8 2016
+
+### updating core on pantheon:
+1. Overwrite drupal core with Pantheon's latest updates
+
+2. Let you resolve conflicts manually in composer.json
+
+3. Blow away composer.lock and vendor and let composer rebuild them as they should be from the reconciled composer.json
